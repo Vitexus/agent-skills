@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+test -d /usr/share/agent-skills/skills
+test -f /usr/share/agent-skills/README.md
+test -f /usr/share/agent-skills/skills/spec-driven-development/SKILL.md
+test -f /usr/share/agent-skills/agents/code-reviewer.md
+
+echo "agent-skills smoke test: OK"

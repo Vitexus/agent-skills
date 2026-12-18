@@ -1,0 +1,27 @@
+Source: agent-skills
+Section: devel
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.2
+Homepage: https://github.com/addyosmani/agent-skills
+Vcs-Git: https://github.com/Vitexus/agent-skills.git
+Vcs-Browser: https://github.com/Vitexus/agent-skills
+Rules-Requires-Root: no
+
+Package: agent-skills
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+Description: Production-grade engineering skills for AI coding agents
+ A collection of reusable agent skills covering the full software development
+ lifecycle: specification, planning, implementation, verification, review, and
+ shipping. Each skill is a structured workflow with steps, checkpoints, and
+ exit criteria that can be used by OpenCode, Claude Code, Cursor, Codex,
+ Gemini CLI, and other compatible AI coding agents.
+ .
+ The package installs the skill definitions, specialist agent personas,
+ lifecycle commands, reference checklists, hooks, and evaluation cases under
+ /usr/share/agent-skills/.

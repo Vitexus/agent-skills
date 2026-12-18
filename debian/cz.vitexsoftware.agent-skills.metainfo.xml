@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>cz.vitexsoftware.agent-skills</id>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Agent Skills</name>
+  <summary>Reusable engineering workflow skills for AI coding agents</summary>
+  <description>
+    <p>
+      Agent Skills is a collection of production-grade engineering skills for
+      AI coding agents. It covers the full software development lifecycle from
+      specification and planning through implementation, verification, review,
+      and shipping.
+    </p>
+    <p>
+      Each skill provides a structured workflow with steps, checkpoints, and
+      exit criteria. The package also includes specialist agent personas,
+      lifecycle commands, reference checklists, hooks, and evaluation cases
+      for use with compatible tools such as OpenCode, Claude Code, Cursor,
+      Codex, and Gemini CLI.
+    </p>
+  </description>
+  <url type="homepage">https://github.com/addyosmani/agent-skills</url>
+  <url type="bugtracker">https://github.com/addyosmani/agent-skills/issues</url>
+  <url type="vcs-browser">https://github.com/Vitexus/agent-skills</url>
+  <developer id="io.github.addyosmani">
+    <name>Addy Osmani</name>
+  </developer>
+</component>

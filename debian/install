@@ -18,3 +18,4 @@ CONTRIBUTING.md usr/share/agent-skills
 README.md usr/share/agent-skills
 LICENSE usr/share/agent-skills
 plugin.json usr/share/agent-skills
+debian/cz.vitexsoftware.agent-skills.metainfo.xml usr/share/metainfo/
